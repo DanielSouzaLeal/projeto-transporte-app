@@ -10,7 +10,7 @@ public class Rota {
     public Rota() {}
 
     public Rota(String origem, String destino, Motorista motorista, Onibus onibus) {
-        this.origem = origem;
+        this.origem = origemm;
         this.destino = destino;
         this.motorista = motorista;
         this.onibus = onibus;
